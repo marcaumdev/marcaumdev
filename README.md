@@ -4,6 +4,10 @@ Cientista de Dados, desenvolvedor de software e educador em tecnologia. Gosto de
 
 [**Portfólio**](https://marcaumdev.github.io/) · [LinkedIn](https://www.linkedin.com/in/marcaumdev/) · [ORCID](https://orcid.org/0009-0008-9151-9612)
 
+<div align="center">
+  <img width="500px" src="https://i.giphy.com/5wKfZYJHfdxW8.webp" alt="Zoro — One Piece" />
+</div>
+
 ## O que eu faço
 
 - **Software:** C#/.NET, Python, APIs, React e TypeScript.
