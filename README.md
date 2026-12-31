@@ -8,6 +8,8 @@
   <a href="https://www.linkedin.com/in/marcaumdev/"><b>LINKEDIN ↗</b></a>
   &nbsp;·&nbsp;
   <a href="https://orcid.org/0009-0008-9151-9612"><b>ORCID ↗</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://lattes.cnpq.br/0151412369542078"><b>LATTES ↗</b></a>
 </p>
 
 <img src="./assets/sobre-pt.svg" alt="Sobre mim" width="290">
@@ -53,7 +55,7 @@ Pesquisa ambiental, dados e visualização em colaboração internacional.
 
 <img src="./assets/pesquisa-pt.svg" alt="Pesquisa" width="290">
 
-Trabalhos científicos e colaboração: [ORCID](https://orcid.org/0009-0008-9151-9612) · [publicações no portfólio](https://marcaumdev.github.io/#publicacoes).
+Trabalhos científicos e colaboração: [ORCID](https://orcid.org/0009-0008-9151-9612) · [Currículo Lattes](https://lattes.cnpq.br/0151412369542078) · [publicações no portfólio](https://marcaumdev.github.io/#publicacoes).
 
 ---
 
