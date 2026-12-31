@@ -52,7 +52,11 @@ Pesquisa ambiental, dados e visualização em colaboração internacional.
 
 <img src="./assets/pesquisa-pt.svg" alt="Pesquisa" width="290">
 
-Trabalhos científicos e colaboração: [ORCID](https://orcid.org/0009-0008-9151-9612) · [Currículo Lattes](https://lattes.cnpq.br/0151412369542078) · [publicações no portfólio](https://marcaumdev.github.io/#publicacoes).
+- **[Crescendo como cidadão: a extensão universitária como caminho para a formação integral do aluno](https://doi.org/10.62899/rcs.v2i4.98)** — Revista Científica SENAI-SP, 2024.
+- **[Integração de Modelos de Machine Learning e Visual Analytics para Predição de Falhas em Máquinas Industriais](https://www.even3.com.br/anais/iicongressounisenai-sp/1264386-integracao-de-modelos-de-machine-learning-e-visual-analytics-para-predicao-de-falhas-em-maquinas-industriais/)** — resumo expandido, II Congresso UniSENAI-SP (2025), publicado em 18/03/2026.
+- **Do dado bruto ao dashboard: integração e comunicação de dados ambientais no projeto FREnTE** — trabalho aceito, anais previstos para 2027; publicação ainda não confirmada.
+
+[ORCID](https://orcid.org/0009-0008-9151-9612) · [Currículo Lattes](https://lattes.cnpq.br/0151412369542078) · [pesquisa no portfólio](https://marcaumdev.github.io/#publicacoes).
 
 ---
 
