@@ -39,10 +39,7 @@ Experiência como instrutor de tecnologia no SENAI-SP.
 **[01 / Portfólio ↗](https://marcaumdev.github.io/)**  
 Mural digital, trilíngue, interativo e com identidade visual própria. [Ver código](https://github.com/marcaumdev/marcaumdev.github.io).
 
-**[02 / CodeMentor IA ↗](https://github.com/marcaumdev/Chatbot)**  
-Chat educacional para programação com inteligência artificial.
-
-**[03 / Projeto FREnTE ↗](https://marcaumdev.github.io/#trabalhos)**  
+**[02 / Projeto FREnTE ↗](https://marcaumdev.github.io/#trabalhos)**  
 Pesquisa ambiental, dados e visualização em colaboração internacional.
 
 ---
